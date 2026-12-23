@@ -1,26 +1,26 @@
 class Mu < Formula
   desc "Fast, hermetic LLM runner and micro-agent in Rust"
   homepage "https://github.com/mameli/mu-harness"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mameli/mu-harness/releases/download/v0.1.9/mu-aarch64-apple-darwin.tar.gz"
-      sha256 "13fa45aa664d52777031a69723f6896d287d8588869813b8abb40955d53b7761"
+      url "https://github.com/mameli/mu-harness/releases/download/v0.1.10/mu-aarch64-apple-darwin.tar.gz"
+      sha256 "022e97cca9456676e0cd068533f9ce148441be20215462d21ada2ae4b813e23b"
     else
-      url "https://github.com/mameli/mu-harness/releases/download/v0.1.9/mu-x86_64-apple-darwin.tar.gz"
-      sha256 "d686b7ff3bad1cbd6b7025343e25892fd6ceb8cb4089e11cde790484ea6edb1c"
+      url "https://github.com/mameli/mu-harness/releases/download/v0.1.10/mu-x86_64-apple-darwin.tar.gz"
+      sha256 "b569d3e66b13b3c1d1a667de531a67f6c0c2672a21c25c8d50fd59c8181d8d9b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mameli/mu-harness/releases/download/v0.1.9/mu-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1608f45fc9db4c5a555d0c3c9384c54bd1936bd5887c608ff8949e52ea0fc30c"
+      url "https://github.com/mameli/mu-harness/releases/download/v0.1.10/mu-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e3efd773a827755fea763ee12acc33d5bae4ed725ba538cd515114151d2741be"
     else
-      url "https://github.com/mameli/mu-harness/releases/download/v0.1.9/mu-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9a82b8434e32ea1b798d0a122d3eb85e80e11a91660212fef6ff691c38825197"
+      url "https://github.com/mameli/mu-harness/releases/download/v0.1.10/mu-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "003566f9c93be6283407d603664aa6a2274900a82ce9913fd609cc29ad1bcbe7"
     end
   end
 
